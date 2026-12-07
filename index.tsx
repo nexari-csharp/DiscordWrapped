@@ -42,7 +42,7 @@ async function openWrapped() {
 export default definePlugin({
     name: "DiscordWrapped",
     description: "Ton récap Discord de l'année en slides animées, avec une carte à partager.",
-    authors: [Devs.Ven],
+    authors: [{ name: "Firex", id:0n }],
     enabledByDefault: true,
 
     start() {
